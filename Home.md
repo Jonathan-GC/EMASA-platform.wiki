@@ -49,7 +49,7 @@ Goals:
   - Python 3.8+ (for some edge scripts)
 - Start services with Docker Compose:
   - cd deploy && docker-compose up --build
-- Access the web UI on http://localhost:3000 (default port — check compose files)
+- Access the web UI on http://localhost:5173 (default port — check compose files)
 
 ---
 
@@ -98,5 +98,4 @@ Please add issues for new features or bugs before large changes.
 - Device won’t connect:
   - Verify network access, broker address, and credentials.
 
-Add more troubleshooting steps to /docs/troubleshooting.md as needed.
-
+Add more troubleshooting steps to /docs/troubleshooting.md as needed. or at the [Troubleshots](https://github.com/Jonathan-GC/EMASA-platform/wiki/Home) page.
