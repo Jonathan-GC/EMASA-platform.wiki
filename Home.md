@@ -98,4 +98,4 @@ Please add issues for new features or bugs before large changes.
 - Device won’t connect:
   - Verify network access, broker address, and credentials.
 
-Add more troubleshooting steps to /docs/troubleshooting.md as needed. or at the [Troubleshots](https://github.com/Jonathan-GC/EMASA-platform/wiki/Home) page.
+Add more troubleshooting steps to /docs/troubleshooting.md as needed. or at the [Troubleshots](https://github.com/Jonathan-GC/EMASA-platform/wiki/12-Troubleshooting) page.
